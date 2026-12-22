@@ -1,0 +1,31 @@
+# Keil MDK build output
+FREERTOS/MDK-ARM/FREERTOS/
+FREERTOS/MDK-ARM/DebugConfig/
+FREERTOS/MDK-ARM/*.uvguix.*
+FREERTOS/MDK-ARM/*.uvoptx
+FREERTOS/MDK-ARM/*.lst
+
+# Compiler / linker output
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.build_log.htm
+
+# IDE / system
+.vscode/
+.idea/
+*.bak
+*.log
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
+*.rar
+*.7z
